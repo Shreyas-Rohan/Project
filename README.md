@@ -42,6 +42,11 @@ Known limitation: the category check looks for capitalised category words, so a 
 starts with e.g. "Good news" would be rejected (the prompt tells the model to avoid this; retries
 usually fix it).
 
+##Architecture Diagram
+
+
+<img width="697" height="535" alt="image" src="https://github.com/user-attachments/assets/b1c80a39-e580-4b66-94b8-5039110d6f1e" />
+
 ## 3. Model used
 `llama-3.3-70b-versatile` via the Groq API (override with `GROQ_MODEL`). Temperature 0.3, JSON mode.
 
