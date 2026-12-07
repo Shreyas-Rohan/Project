@@ -73,3 +73,15 @@ Push to GitHub → share.streamlit.io → *New app* → `app.py` → **Advanced 
 ## Repository layout
 `app.py` UI · `aqi_core.py` pandas logic · `ai_tools.py` Groq + validation · `charts.py` chart ·
 `prompts/` · `data/` · `scripts/` · `tests/` · `test-log.md` · `.env.example`
+
+
+##Demo video
+
+
+
+
+
+
+https://github.com/user-attachments/assets/281b88ac-5a5b-4a4a-9fad-3c43b909e3bf
+
+
